@@ -9,4 +9,4 @@ Docker/ny_taxi_postgres_data/
 .ipynb_checkpoints/
 
 # Python cache
-__pycache__/
+__pycache__/Docker/yellow_tripdata_2021-01.csv
