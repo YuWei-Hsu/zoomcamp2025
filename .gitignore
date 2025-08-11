@@ -1,0 +1,12 @@
+# Docker volumes
+Docker/ny_taxi_postgres_data/
+
+# Data files
+*.csv
+*.csv.gz
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
